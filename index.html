@@ -1,61 +1,133 @@
 
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
-    <meta charset="UTF-8"> 
-    <meta name="google-site-verification" content="JtoO8vfXUz37yep83wNpXkxX_dCjRRLkuQ0rGOn43K4" />
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>هوش مصنوعی | فناوری آینده</title>
+
+    <title>هوش مصنوعی چیست؟ | فناوری آینده</title>
+
+    <meta name="description" content="با هوش مصنوعی، کاربردهای آن در زندگی روزمره، آموزش، پزشکی و فناوری آینده آشنا شوید.">
+
+    <meta name="keywords" content="هوش مصنوعی, AI, فناوری آینده, هوش مصنوعی چیست, تکنولوژی, علوم کامپیوتر">
+
+    <meta name="author" content="Yekta">
+
+    <meta name="robots" content="index, follow">
+
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="JtoO8vfXUz37yep83wNpXkxX_dCjRRLkuQ0rGOn43K4" />
 
     <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
         body {
             margin: 0;
             font-family: Tahoma, sans-serif;
             background-color: #f3f6fb;
             color: #202b40;
+            line-height: 2;
         }
 
         header {
-            background-color: #101d35;
+            background: linear-gradient(135deg, #101d35, #2456a6);
             color: white;
             text-align: center;
-            padding: 35px 20px;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #dce8ff;
         }
 
         nav {
             background-color: #20365b;
             padding: 15px;
             text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
         }
 
         nav a {
             color: white;
             text-decoration: none;
-            margin: 15px;
+            margin: 0 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #8db9ff;
         }
 
         main {
-            max-width: 850px;
+            max-width: 900px;
             margin: 35px auto;
             padding: 20px;
         }
 
         section {
             background: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
         }
 
         h2 {
             color: #2456a6;
+            border-right: 4px solid #2456a6;
+            padding-right: 12px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            background: #e8f0ff;
+            padding: 18px;
+            border-radius: 10px;
+            color: #20365b;
         }
 
         footer {
             background: #101d35;
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 25px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 24px;
+            }
+
+            nav a {
+                margin: 0 6px;
+                font-size: 12px;
+            }
+
+            main {
+                padding: 12px;
+            }
+
+            section {
+                padding: 20px;
+            }
         }
     </style>
 </head>
@@ -70,6 +142,7 @@
     <nav>
         <a href="#intro">معرفی</a>
         <a href="#uses">کاربردها</a>
+        <a href="#advantages">مزایا</a>
         <a href="#future">آینده</a>
     </nav>
 
@@ -77,30 +150,68 @@
 
         <section id="intro">
             <h2>هوش مصنوعی چیست؟</h2>
+
             <p>
-                هوش مصنوعی یا AI شاخه‌ای از علوم کامپیوتر است
-                که به ساخت سیستم‌هایی می‌پردازد که می‌توانند
-                بعضی از کارهای هوشمندانه انسان را انجام دهند.
+                هوش مصنوعی یا Artificial Intelligence (AI)
+                شاخه‌ای از علوم کامپیوتر است که به ساخت
+                سیستم‌هایی می‌پردازد که می‌توانند برخی از
+                فعالیت‌های هوشمندانه انسان را انجام دهند.
             </p>
+
+            <p>
+                این فناوری به رایانه‌ها کمک می‌کند اطلاعات
+                را تحلیل کنند، الگوها را تشخیص دهند و
+                در انجام بعضی از کارها تصمیم‌گیری کنند.
+            </p>
+
+            <div class="highlight">
+                هوش مصنوعی یکی از مهم‌ترین فناوری‌های
+                تأثیرگذار در دنیای امروز است.
+            </div>
         </section>
 
         <section id="uses">
             <h2>کاربردهای هوش مصنوعی</h2>
+
+            <p>
+                هوش مصنوعی در زمینه‌های مختلفی مورد استفاده قرار می‌گیرد:
+            </p>
+
             <ul>
-                <li>آموزش و یادگیری</li>
-                <li>پزشکی و تشخیص بیماری</li>
+                <li>آموزش و یادگیری هوشمند</li>
+                <li>پزشکی و کمک به تشخیص بیماری‌ها</li>
                 <li>رباتیک و صنعت</li>
-                <li>ترجمه زبان‌ها</li>
+                <li>ترجمه زبان‌های مختلف</li>
                 <li>ساخت تصاویر و محتوای دیجیتال</li>
+                <li>خودروهای هوشمند</li>
+            </ul>
+        </section>
+
+        <section id="advantages">
+            <h2>مزایای هوش مصنوعی</h2>
+
+            <ul>
+                <li>افزایش سرعت انجام برخی فعالیت‌ها</li>
+                <li>کمک به تحلیل حجم زیادی از اطلاعات</li>
+                <li>کمک به یادگیری و آموزش</li>
+                <li>کاهش بعضی از خطاهای انسانی</li>
+                <li>ایجاد فرصت‌های جدید در علم و فناوری</li>
             </ul>
         </section>
 
         <section id="future">
             <h2>آینده هوش مصنوعی</h2>
+
             <p>
-                هوش مصنوعی می‌تواند در آینده بسیاری از
-                فعالیت‌های روزمره را آسان‌تر کند و فرصت‌های
-                جدیدی در علم و فناوری به وجود آورد.
+                هوش مصنوعی در حال پیشرفت است و می‌تواند
+                در آینده نقش مهم‌تری در زندگی انسان‌ها داشته باشد.
+                این فناوری فرصت‌های تازه‌ای در زمینه آموزش،
+                پزشکی، صنعت و ارتباطات ایجاد خواهد کرد.
+            </p>
+
+            <p>
+                شناخت درست هوش مصنوعی و یادگیری نحوه استفاده
+                مسئولانه از آن، یکی از مهارت‌های مهم دنیای آینده است.
             </p>
         </section>
 
@@ -109,6 +220,7 @@
     <footer>
         <p>طراحی و اجرا با HTML و CSS</p>
         <p>پروژه آموزشی درس طراحی وب</p>
+        <p>طراح سایت: Yekta</p>
     </footer>
 
 </body>
